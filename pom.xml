@@ -39,7 +39,7 @@
         <smallrye-reactive-messaging.version>5.0.0</smallrye-reactive-messaging.version>
         <artemis.version>2.57.0</artemis.version>
         <assertj.version>3.27.7</assertj.version>
-        <wiremock.version>3.13.2</wiremock.version>
+        <wiremock.version>3.13.3</wiremock.version>
         <jakarta.jms-api.version>3.1.0</jakarta.jms-api.version>
         <quarkus-spring-api.version>7.0.SP2</quarkus-spring-api.version>
         <quarkus-artemis.version>3.15.0</quarkus-artemis.version>
